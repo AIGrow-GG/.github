@@ -21,9 +21,11 @@ Three public lists, no key needed. They change with our prices, so read them ins
 | [`/v1/models`](https://aigrow.gg/v1/models) | The model list in OpenRouter's format, USD per token |
 | [`/api/ratio_config`](https://aigrow.gg/api/ratio_config) | Ratios for New API panels |
 
-New on the list, read on 22 December 2026, in USD through AIGROW credit:
+New on the list, read on 23 December 2026, in USD through AIGROW credit:
 
 - `gemini-helium`: 0.75 input and 3.75 output per million tokens.
+- `qwen4-max`: 0.90 input and 2.70 output.
+- `minimax-m4`: 0.48 input and 1.86 output.
 - `grok-imagine-video-1.5`: 0.048 a second at 480p, 0.084 at 720p and 0.15 at 1080p.
 
 ## If you run a New API panel
