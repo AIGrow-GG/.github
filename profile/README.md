@@ -34,6 +34,7 @@ Add AIGROW as an OpenAI channel with the base URL `https://aigrow.gg`, then pick
 
 ## Repositories
 
+- [llm-api-cookbook](https://github.com/AIGrow-GG/llm-api-cookbook): twelve recipes for the parts of LLM APIs that break in production, in Python and TypeScript, for any compatible address.
 - [model-check](https://github.com/AIGrow-GG/model-check): asks an API endpoint and the model's maker the same questions, and puts the answers side by side.
 - [agent-history-check](https://github.com/AIGrow-GG/agent-history-check): which coding agents rewrite the conversation they send, and what that costs in cache.
 - Plugins for [Dify](https://github.com/guglielmo-io/dify-plugin-aigrow), [Agent Zero](https://github.com/guglielmo-io/agent-zero-aigrow-provider) and [Hermes Agent](https://github.com/guglielmo-io/hermes-aigrow-provider).
